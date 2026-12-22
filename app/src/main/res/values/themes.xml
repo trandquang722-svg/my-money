@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.MyMoney" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window</item>
+    </style>
+    <color name="window">#F4F7F6</color>
+    <color name="icon_bg">#0E3B31</color>
+</resources>

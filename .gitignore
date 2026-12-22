@@ -1,0 +1,15 @@
+.gradle/
+build/
+.kotlin/
+local.properties
+keystore/
+keystore.properties
+dist/
+.DS_Store
+
+# Skill thiết kế của bên thứ ba, chỉ dùng trên máy
+.agents/
+.claude/
+skills-lock.json
+.wrangler/
+node_modules/

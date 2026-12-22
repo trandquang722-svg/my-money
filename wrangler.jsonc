@@ -1,0 +1,6 @@
+{
+  // Trang tải app, triển khai bằng Cloudflare Workers (static assets).
+  "name": "my-money",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site" }
+}
